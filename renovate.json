@@ -6,6 +6,9 @@
   },
   "updatePinnedDependencies": false,
   "stabilityDays": 2,
+  "vulnerabilityAlerts": {
+    "enabled": true
+  },
   "timezone": "Asia/Jakarta",
   "schedule": ["before 1am on the first day of the month"]
 }
